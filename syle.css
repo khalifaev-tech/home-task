@@ -28,6 +28,35 @@ header {
 .menu {
     display: none;
 }
+.about {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    max-width: 1200px;
+    margin: 100px auto;
+}
+
+.about img {
+    width: 50%;
+    border-radius: 5px;
+}
+
+.about-text {
+    width: 50%;
+}
+
+.about-text h2 {
+    font-size: 32px;
+}
+
+.about-text p {
+    color: gray;
+    line-height: 1.6;
+}
+
+
+
+
 
 @media (max-width: 500px) {
     .container {
@@ -45,6 +74,22 @@ header {
     .menu {
         display: block;
     }
- 
+ .about {
+        max-width: 500px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .about img {
+        width: 100%;
+    }
+
+    .about-text {
+        width: 100%;
+    }
+
+    .about-text h2 {
+        font-size: 24px;
+    }
    
 }
