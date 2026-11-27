@@ -115,6 +115,49 @@ header {
     color: #767676;
     line-height: 1.5;
 }
+  .test h2 {
+        font-size: 24px;
+        line-height: 1.4;
+        margin-bottom: 30px;
+    }
+
+    .test-cont {
+        display: flex;
+       
+        align-items: center;
+        gap: 25px;
+        width: 1200px;
+    }
+
+    .test-card {
+        box-shadow: 2px 5px 20px lightgray;
+        border-radius: 20px;
+          border: 2px solid rgb(234, 226, 226);
+        width: 100%;
+        padding: 25px;
+        box-sizing: border-box;
+    }
+
+    .test-user {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    .test{
+     
+       max-width: 1200px;
+        margin: auto;
+    }
+    .tex{
+     
+        display: flex;
+    }
+    .about2{
+        background-color: #69b99d;
+        border-radius: 10px;
+        border: none;
+        padding: ;
+    }
 
 
 
@@ -165,6 +208,10 @@ header {
     .service-card {
         width: 100%;
         padding: 40px 25px;
+    }
+     .test {
+        padding: 40px 20px;
+        margin: 50px auto;
     }
 
 }
