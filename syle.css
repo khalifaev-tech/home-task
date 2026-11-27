@@ -53,6 +53,68 @@ header {
     color: gray;
     line-height: 1.6;
 }
+.service-card p {
+    color: gray;
+    line-height: 1.6;
+}
+.services {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #fafafa;
+}
+
+.services h2 {
+    font-size: 30px;
+    color: #0f241d;
+    margin-bottom: 15px;
+}
+
+.services-description {
+    max-width: 450px;
+    margin: 0 auto 50px;
+    color: #0f241d;
+    line-height: 1.4;
+}
+
+.services-description span {
+    color: #69b99d;
+    font-weight: bold;
+}
+
+.services-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.service-card {
+    width: 33.33%;
+    padding: 45px 30px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 0 #69b99d,
+                0 0 12px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+}
+
+.service-card img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.service-card h3 {
+    font-size: 21px;
+    color: #0f241d;
+    margin: 20px 0 12px;
+}
+
+.service-card p {
+    font-size: 14px;
+    color: #767676;
+    line-height: 1.5;
+}
 
 
 
@@ -91,4 +153,19 @@ header {
     .about-text h2 {
         font-size: 24px;
     }
+    .services {
+        padding: 60px 20px;
+    }
+
+    .services-cards {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .service-card {
+        width: 100%;
+        padding: 40px 25px;
+    }
+
 }
+    
