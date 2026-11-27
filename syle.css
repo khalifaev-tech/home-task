@@ -60,7 +60,7 @@ header {
 
 @media (max-width: 500px) {
     .container {
-        flex-directio n: column;
+        flex-direction: column;
     }
 
     .item {
@@ -91,5 +91,4 @@ header {
     .about-text h2 {
         font-size: 24px;
     }
-   
 }
